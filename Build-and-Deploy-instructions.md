@@ -40,8 +40,8 @@ sudo apt-get install -y docker-ce
 
 ```
 ### Create required directories
-```
 assuming you are still in your cloud instance
+```
 cd /home/ubuntu
 mkdir -p /home/ubuntu/cloud/kubernetes
 mkdir -p /home/ubuntu/cloud/bin
