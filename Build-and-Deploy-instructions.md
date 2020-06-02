@@ -39,14 +39,15 @@ apt-cache policy docker-ce
 sudo apt-get install -y docker-ce
 
 ```
-## Create required directories
+### Create required directories
 ```
+assuming you are still in your cloud instance
 cd /home/ubuntu
 mkdir -p /home/ubuntu/cloud/kubernetes
 mkdir -p /home/ubuntu/cloud/bin
 ```
 
-# install Go on your local machine
+# Install Go on your local machine
 ```
 sudo su
 curl -O https://dl.google.com/go/go1.14.3.linux-amd64.tar.gz
@@ -62,6 +63,7 @@ cd $HOME/work/src
 You should be in $HOME/work/src directory
 ```
 git clone https://github.com/AartiJivrajani/All-On-Cloud-9.git
+cd All-On-Cloud-9
 export GO111MODULE=on
 export INSTANCE=<ip_address_of EC2 instance>
 make deploy //ensure your pem file is present in ~/
