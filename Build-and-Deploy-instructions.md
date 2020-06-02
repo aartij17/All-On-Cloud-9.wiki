@@ -89,6 +89,37 @@ kubectl create -f .
 kubectl get pods (all the pods should be in running state)
 ```
 
+# Invoke APIs
+### fetch the node IP address
+```
+kubectl describe node | grep Internal | cut -f 2 -d : | sed 's/^ *//g'
+```
+
+### Invoke APIs
+```
+curl -X POST \
+  http://<node_IP>:30085/app/manufacturer \
+  -H 'Content-Type: application/json' \
+  --data-raw '{
+	"num_units_to_sell":10,
+	"amount_to_be_collected":50,
+	"transaction_type": "LOCAL_TXN"
+}'
+
+
+curl -X POST \
+  http://<node_IP>:30086/app/supplier \
+  -H 'Content-Type: application/json' \
+  -H 'cache-control: no-cache' \
+  -d '{
+	"to_application":"SUPPLIER",
+	"num_units_to_buy":20,
+	"amount_paid":102,
+	"shipping_service": "FEDEX",
+	"shipping_cost": 2, 
+	"transaction_type": "LOCAL_TXN"
+}'
+```
 
 
 
