@@ -38,6 +38,8 @@ sudo apt-get update
 apt-cache policy docker-ce
 sudo apt-get install -y docker-ce
 
+kind create cluster
+kubectl cluster-info --context kind-kind
 ```
 ### Create required directories
 assuming you are still in your cloud instance
@@ -72,13 +74,11 @@ cd All-On-Cloud-9
 export GO111MODULE=on
 go mod tidy
 export INSTANCE=<ip_address_of EC2 instance>
-make deploy //ensure your pem file is present in ~/
+make deploy-local //ensure your pem file is present in ~/
 ```
 
 # Build docker and k8s artefacts
 ```
-ssh -i <pem_file> ubuntu@<ip_address_of_ec2_instance>
-sudo su
 cd /home/ubuntu/cloud
 
 docker build -t aartij17/cloud:nats -f Dockerfile.nats --no-cache .
