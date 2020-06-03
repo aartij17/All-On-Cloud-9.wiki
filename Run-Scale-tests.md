@@ -37,17 +37,17 @@ Now once all dependencies are installed:
 Open three separate terminals and ssh into the instance
 #### On terminal 1:
 ```
-cd go/bin
+cd /home/ubuntu/go/bin
 ./nats-server
 ```
 #### On terminal 2
 ```
-cd go/src/All-On-Cloud-9/bpaxos/tests
+cd /home/ubuntu/go/src/All-On-Cloud-9/bpaxos/tests
 sh scalability_test.sh
 ```
 #### On terminal 3
 ```
-cd go/src/All-On-Cloud-9/bpaxos/test_client
+cd /home/ubuntu/go/src/All-On-Cloud-9/bpaxos/test_client
 ```
 At this point, you want to wait for all of the nodes from terminal 2 to finish initializing. 
 You may run: 
