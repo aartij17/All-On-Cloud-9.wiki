@@ -112,7 +112,17 @@ curl -X POST \
 	"transaction_type": "LOCAL_TXN"
 }'
 
+kubectl get pods | grep manufacturer1
+copy the name of the pod that you see
+kubectl logs -f <pod_name>
+You should be able to see logs such as these: 
+**********************************************************************************************
+WARNING[0082] [Node], [Outgoing edges], [Incoming Edges]
+WARNING[0082] {[XXX] [] [LOCAL-MANUFACTURER-11]}
+WARNING[0082] {[LOCAL-MANUFACTURER-11] [XXX] []}
+**********************************************************************************************
 
+Repeat again for the below API(local supplier transaction)
 curl -X POST \
   http://<node_IP>:30086/app/supplier \
   -H 'Content-Type: application/json' \
