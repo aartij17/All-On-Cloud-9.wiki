@@ -29,7 +29,7 @@ scp the tar file into this instance inside of /home/ubuntu/go/src/ and then unta
 (or git clone https://github.com/AartiJivrajani/All-On-Cloud-9.git)   
 Run the following
 ```
-cd All-On-Cloud-9
+cd /home/ubuntu/go/src/All-On-Cloud-9
 git fetch origin bpaxos2
 git checkout bpaxos2
 ```
