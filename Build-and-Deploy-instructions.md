@@ -92,7 +92,7 @@ cd kubernetes
 kubectl create -f .
 
 // now check if all the pods are running
-kubectl get pods (all the pods should be in running state)
+kubectl get pods -w (all the pods should be in running state)
 ```
 
 # Invoke APIs
