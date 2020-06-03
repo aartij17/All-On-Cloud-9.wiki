@@ -48,6 +48,7 @@ mkdir -p /home/ubuntu/cloud/bin
 ```
 
 # Install Go on your local machine
+Please note that the working directory("work" in the example below) should be an empty directory. 
 ```
 sudo su
 curl -O https://dl.google.com/go/go1.14.3.linux-amd64.tar.gz
