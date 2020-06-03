@@ -8,7 +8,7 @@ SSH into this instance.
 
 ### Install Go
 ```
-wget -c https://storage.googleapis.com/golang/go1.14.4.linux-amd64.tar.gz
+wget -c https://storage.googleapis.com/golang/go1.14.3.linux-amd64.tar.gz
 
 sudo tar -C /usr/local -xvzf go1.14.3.linux-amd64.tar.gz
 
