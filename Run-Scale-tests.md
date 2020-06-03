@@ -10,7 +10,7 @@ SSH into this instance.
 ```
 wget -c https://storage.googleapis.com/golang/go1.14.4.linux-amd64.tar.gz
 
-sudo tar -C /usr/local -xvzf go1.7.3.linux-amd64.tar.gz
+sudo tar -C /usr/local -xvzf go1.14.3.linux-amd64.tar.gz
 
 mkdir -p ~/go/{bin,src,pkg}
 ```
