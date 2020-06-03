@@ -45,9 +45,12 @@ assuming you are still in your cloud instance
 cd /home/ubuntu
 mkdir -p /home/ubuntu/cloud/kubernetes
 mkdir -p /home/ubuntu/cloud/bin
+
+apt-get update
+apt install make
 ```
 
-# Install Go on your local machine
+# Install Go
 Please note that the working directory("work" in the example below) should be an empty directory. 
 ```
 sudo su
