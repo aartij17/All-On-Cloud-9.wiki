@@ -54,6 +54,7 @@ curl -O https://dl.google.com/go/go1.14.3.linux-amd64.tar.gz
 tar xvf go1.14.3.linux-amd64.tar.gz
 sudo chown -R root:root ./go
 sudo mv go /usr/local
+mkdir -p $HOME/work
 export GOPATH=$HOME/work
 export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin
 mkdir -p $HOME/work/src
@@ -65,6 +66,7 @@ You should be in $HOME/work/src directory
 git clone https://github.com/AartiJivrajani/All-On-Cloud-9.git
 cd All-On-Cloud-9
 export GO111MODULE=on
+go mod tidy
 export INSTANCE=<ip_address_of EC2 instance>
 make deploy //ensure your pem file is present in ~/
 ```
